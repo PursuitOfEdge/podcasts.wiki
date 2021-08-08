@@ -1,0 +1,1 @@
+- When you see your own theta, your life as time decay, you dig deeper. You think this thing, and this other thing, and this other thing, they all have to fall away. Because they just don't rank anymore. Long thoughts. Intensity over time. 
