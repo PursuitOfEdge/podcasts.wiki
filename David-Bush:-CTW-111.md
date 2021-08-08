@@ -1,1 +1,3 @@
-- When you see your own theta, your life as time decay, you dig deeper. You think this thing, and this other thing, and this other thing, they all have to fall away. Because they just don't rank anymore. Long thoughts. Intensity over time. 
+- isolating oneself away from distraction is crucial. it has to be a certain time of day, a certain day, the right day, or a regular schedule. i'm a believer in intensity over time. time is good, having a schedule is good but intensity. being undistracted so you can have long thoughts.
+
+- when you see your own theta, your life as time decay, you dig deeper. you think this thing, and this other thing, and this other thing, they all have to fall away. because they just don't rank anymore. long thoughts. intensity over time. 
