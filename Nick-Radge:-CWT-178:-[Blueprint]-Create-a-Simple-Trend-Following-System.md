@@ -26,3 +26,6 @@
 - RM strats have 55% win rate
 - maxDD 48% but is ok, avg is sub 20%
 - profit factor/payoff ratio should be over 2, his is 2.56, winloss ratio over 3
+- try testing the params individually, try 50-100 weeks, etc. 
+- would be hesitant about adding more parameters than this
+- trailing stop based on close and enter/exit on open 
