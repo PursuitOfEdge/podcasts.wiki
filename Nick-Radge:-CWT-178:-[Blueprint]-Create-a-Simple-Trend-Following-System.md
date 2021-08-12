@@ -1,3 +1,5 @@
+https://youtu.be/EUUd2kq1Mh4
+
 - the turtle system still works, just on longer time frames
 - 20 week breakout of the high
 - add confirmation, rate of change over last 20 weeks is over 30
