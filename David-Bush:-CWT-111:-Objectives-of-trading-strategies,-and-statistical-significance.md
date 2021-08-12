@@ -25,3 +25,5 @@ https://www.youtube.com/watch?v=nL4l9ObX0x0
 - Cal Newport, Deep Work, deliberate practice and time
 - when you see your own theta, your life as time decay, you dig deeper. you think this thing, and this other thing, and this other thing, they all have to fall away. because they just don't rank anymore. long thoughts. intensity over time. 
 - likes pomodoro
+
+![](https://mk0waitbutwhy9c3hjku.kinstacdn.com/wp-content/uploads/2014/05/Weeks.png)
