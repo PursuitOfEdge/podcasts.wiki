@@ -1,3 +1,5 @@
+long thoughts, intensity over time, your own life as theta decay
+
 https://www.youtube.com/watch?v=nL4l9ObX0x0
 
 - started in Tradestation, EasyLanguage, etc. now uses R and hired a PhD programmer
