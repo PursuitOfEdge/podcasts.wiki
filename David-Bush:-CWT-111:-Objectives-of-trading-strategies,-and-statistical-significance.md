@@ -24,3 +24,4 @@ https://www.youtube.com/watch?v=nL4l9ObX0x0
 - isolating oneself away from distraction is crucial. it has to be a certain time of day, a certain day, the right day, or a regular schedule. i'm a believer in intensity over time. time is good, having a schedule is good but intensity. being undistracted so you can have long thoughts. keep it cached. uninterrupted thoughts so one can have a hierarchy, in ones mind, as they're coding. keep that all day, cached. because if you get interrupted you can lose some really big things you may be on the verge of developing. 
 - Cal Newport, Deep Work, deliberate practice and time
 - when you see your own theta, your life as time decay, you dig deeper. you think this thing, and this other thing, and this other thing, they all have to fall away. because they just don't rank anymore. long thoughts. intensity over time. 
+- likes pomodoro
