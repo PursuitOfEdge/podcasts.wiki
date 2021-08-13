@@ -19,7 +19,7 @@ https://youtu.be/EUUd2kq1Mh4
 - breakout is 20 week, 100 days, half the index filter
 - in his testing shows volatility weighted positions don't really help or make a difference 
 - ranking system rate of change over last 100 days
-- using rate of change ranking to get same backtest results
+- using rate of change ranking to get same backtest results ***
 - nick ASX only trades small industrials outside of ASX 100 and inside the ASX 500
 - uses an average volume filter over last 50 days and order size no more 2/3% of daily average volume over that period of time
 - trades the small cap cause of highest volatility and return
