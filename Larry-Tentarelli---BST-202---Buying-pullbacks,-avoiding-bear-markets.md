@@ -1,0 +1,20 @@
+- long-term trend following, 3-6 months, big large cap names
+- higher highers, higher lows, rising moving averages, then add on pullbacks
+- if lower highs, lower lows, below the 50 MA, play more defense 
+- ^ there is no indicator more reliable than just price trend
+- 1. price trend, 2. moving averages, 3. relative strength
+- likes moving averages because they are black and white
+- looks at daily range, if narrow then market is quiet, if large and especially to the downside, then gets more cautious 
+- he needs to see either a flat or rising index, if the index is pulling down he is more defensive because that falling index will pull down most stocks
+- SP ran up to 20 MA and failed, rolled over it, crossed the 50 MA to the downside, and consistent lower lows
+- uses the 50 MA extensively 
+- uses the 20, 50, 100, 200
+- doesn't use MA crosses much, but checks that they confirm the main trend
+- doesn't trade VIX, but looks at average daily range for volatility
+- still trades with discretion cause he likes to use experience
+- he usually tightens stops but sometimes just cuts immediately 
+- always wants to go for the strongest charts
+- goes for strongest stocks, strongest relative strength, closest to breakout level
+- 150% of ADR and a 1-2 ATR move to the upside for something to reverse
+- high volume gap down, then a rubber band, things immediately go up, buyers come in 
+
