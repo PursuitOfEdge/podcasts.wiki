@@ -18,3 +18,4 @@ https://www.youtube.com/watch?v=7v6DQ4qyYIo&t=1304&ab_channel=RichardMoglen
 - doesn't like how when he was long only, he knew about the risk e.g. a -50% down market, so he had to do something about it and trade short or else it would've drove him nuts
 - "i set up indicators based on an inventory of myself"
 - the keys to success are: good principles, process, risk management 
+- "it's just about getting your indicators to buy low, sell high"
