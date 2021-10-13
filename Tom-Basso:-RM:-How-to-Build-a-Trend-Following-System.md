@@ -28,3 +28,4 @@ https://www.youtube.com/watch?v=7v6DQ4qyYIo&t=1304&ab_channel=RichardMoglen
 - "you will pick up every major up swing in the stock market in all of history, and you will get out of every major debacle eventually after taking a hit" - so there is robustness / a lack of restriction
 - likes Keltner Channels: 21 EMA, 21 ATR, 2.0 multiplier - we have a moving average that goes with the trend and volatility adjusted, expanding volatility = stops further away, quiet volatility = stops closer 
 - return to risk is the most important metric (Sortino Ratio and MAR ratio)
+- thinks Sharpe Ratio is ridiculous and bad because we don't care about upside volatility, it's always good
