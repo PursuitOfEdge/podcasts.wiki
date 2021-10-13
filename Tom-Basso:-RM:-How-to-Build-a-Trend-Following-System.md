@@ -19,3 +19,4 @@ https://www.youtube.com/watch?v=7v6DQ4qyYIo&t=1304&ab_channel=RichardMoglen
 - "i set up indicators based on an inventory of myself"
 - the keys to success are: good principles, process, risk management 
 - "it's just about getting your indicators to buy low, sell high"
+- stopped caring about fundamentals and just focuses on price
