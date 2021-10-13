@@ -23,3 +23,8 @@ https://www.youtube.com/watch?v=7v6DQ4qyYIo&t=1304&ab_channel=RichardMoglen
 - "only price pays" "earnings, good or bad, don't really cause risk" 
 - says the core of profits is just a big trend
 - recommends Laurens Bensdorp "filling the hole" 
+- Jack Schwager "degrees of restriction"
+- 10 MA > 50 MA => buy, other way you sell (2 degrees)
+- "you will pick up every major up swing in the stock market in all of history, and you will get out of every major debacle eventually after taking a hit" - so there is robustness / a lack of restriction
+- likes Keltner Channels: 21 EMA, 21 ATR, 2.0 multiplier - we have a moving average that goes with the trend and volatility adjusted, expanding volatility = stops further away, quiet volatility = stops closer 
+- return to risk is the most important metric (MAR ratio)
