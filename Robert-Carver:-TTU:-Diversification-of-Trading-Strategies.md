@@ -14,5 +14,5 @@
 - when trading discretionary, he recommends just setting a stop and you can't get out of the trade until the stop is hit, which forces someone to manage the trade correctly 
 - most pro managers have a vola target, say car analogy 50 mph that they try to hit over a number of years, and how they drive on a specific trade is just determined by the forecast, with some sort of limit
 - his limit is 100 mph so he would never have an expected known risk of more than 2x his long-run average target 
-- **but could go down -10% or -15% on the whole portfolio**
+- **but could go down -10% or -15% on the whole portfolio** regularly 
 - 
