@@ -15,4 +15,11 @@
 - most pro managers have a vola target, say car analogy 50 mph that they try to hit over a number of years, and how they drive on a specific trade is just determined by the forecast, with some sort of limit
 - his limit is 100 mph so he would never have an expected known risk of more than 2x his long-run average target 
 - **but could go down -10% or -15% on the whole portfolio** regularly 
+- if starting a research team he would look at size, intelligence, diversity in opinions
+- says a good system design is like building a building, then you just have to maintain it. says these firms are too big with too many researchers
+- trend following is a self-fulfilling prophecy
+- favors sharpe ratio, skew 
+- negative skew: relative value, skew, long/short
+- is worried about negative skew strategies because they have not have their big down day in the backtest
+- is always worried about strategies that win often, make a lot of money, but haven't had a big loss - then it must always be exposed to one
 - 
