@@ -22,4 +22,13 @@
 - negative skew: relative value, skew, long/short
 - is worried about negative skew strategies because they have not have their big down day in the backtest
 - is always worried about strategies that win often, make a lot of money, but haven't had a big loss - then it must always be exposed to one
-- 
+- his own trading:
+  - 40 futures markets
+  - diversification is the only free lunch
+  - a whole bunch of assets and geographies
+  - if he had more capital he'd have more markets
+  - theoretically there is always a benefit in adding another market that isn't 100% correlated
+  - his system is actually only 40% trend following
+  - also has a carry/contango yield system
+  - has a short bias on the VIX and european V2X - he believes being short the implied vol vs. realizable premium is a source of return, with an allocation of about 5-10%, these have about 4x the skew of the equity markets they track and if 2008 happened again it would be pretty dangerous, but he's also running carry and trend so if anything really bad happened he'd be out of the system so it's not much of a concern
+  - when he was younger he would be more flexible with his system, but now that he is older he is more rigorous and prefers simplicity, so if he's gonna put something in this system he needs strong evidence that it's legit 
