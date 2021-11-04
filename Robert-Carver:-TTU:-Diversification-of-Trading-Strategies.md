@@ -36,4 +36,5 @@
   - if you had a risk target of -20%, aiming for a sharpe of 0.5, it'd be about -10% drawdown, there may be 10 year periods where average drawdown is -50%, worst drawdowns are about -40% over a 10 year period about 2x risk target, if you're running a system for a few years and it goes down -40% you shouldn't panic because that's about what you should expect (WHAT?)
   - you really want to be a position where you can lose ALL the money you're trading, like -80% drawdown, what?
   -  "The Predictors" - by Don Farmer
+  - if he could pass down one thing to his children, it's optimism. he's a very optimistic person who has never regretted something in the past 
   
