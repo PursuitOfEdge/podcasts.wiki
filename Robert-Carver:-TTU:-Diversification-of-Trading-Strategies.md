@@ -32,3 +32,8 @@
   - also has a carry/contango yield system
   - has a short bias on the VIX and european V2X - he believes being short the implied vol vs. realizable premium is a source of return, with an allocation of about 5-10%, these have about 4x the skew of the equity markets they track and if 2008 happened again it would be pretty dangerous, but he's also running carry and trend so if anything really bad happened he'd be out of the system so it's not much of a concern
   - when he was younger he would be more flexible with his system, but now that he is older he is more rigorous and prefers simplicity, so if he's gonna put something in this system he needs strong evidence that it's legit 
+  - test with some random data for real drawdowns
+  - if you had a risk target of -20%, aiming for a sharpe of 0.5, it'd be about -10% drawdown, there may be 10 year periods where average drawdown is -50%, worst drawdowns are about -40% over a 10 year period about 2x risk target, if you're running a system for a few years and it goes down -40% you shouldn't panic because that's about what you should expect (WHAT?)
+  - you really want to be a position where you can lose ALL the money you're trading, like -80% drawdown, what?
+  -  "The Predictors" - by Don Farmer
+  
