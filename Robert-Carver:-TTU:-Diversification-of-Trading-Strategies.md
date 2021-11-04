@@ -1,1 +1,18 @@
-a
+- people generally have a strong pref for systems that make money every month but every now and then lose a lot, which is the opposite of trend following
+- realize there are known risks and unknown risks, and we can't forget/ignore that unknown risk can happen
+- some people add skew/kurtosis to make their equity curve more blocky and realistic, co-skewness correlation
+- the more fancy your risk model the more calibration you need to do, and you're mostly just capturing expected risk, not enough unexpected risk 
+- so he prefers to just keep it simple, just looks at risk as standard deviation and corrrelation
+- assumes the worst e.g. what if all correlations go to 1 - how much am i able to lose?
+- emphasizes going for a simple risk model that is easy for you to understand so it feels better
+- "if you get this risk management part right, the entries/exits don't matter as much"
+- says how stops are written about is incorrect e.g. people usually say "don't risk more than 2%" so if you have more money, you have a bigger stop, but the market doesn't know how much money you have and doesn't care, so the smaller trader gets stopped out earlier and the bigger trader gets stopped out earlier and this is wrong, and therefore smaller traders trade more frequently
+- but the truth is the holding period / volatility is the market has nothing to do with how much money you have 
+- so when setting a top it should be based on how volatile the market is and how long you want to hold it 
+- then it gets on to the position sizing which is actually how much money you want to risk. divergent systems can risk bigger than convergent systems based on their skew of returns 
+- he does continuous trading which means he doesn't really have a stop, but he has a target position which is implied by forecasts and if the price changes the target position then he trades from long/flat/close
+- when trading discretionary, he recommends just setting a stop and you can't get out of the trade until the stop is hit, which forces someone to manage the trade correctly 
+- most pro managers have a vola target, say car analogy 50 mph that they try to hit over a number of years, and how they drive on a specific trade is just determined by the forecast, with some sort of limit
+- his limit is 100 mph so he would never have an expected known risk of more than 2x his long-run average target 
+- **but could go down -10% or -15% on the whole portfolio**
+- 
