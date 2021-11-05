@@ -36,3 +36,4 @@
 - tighten stop dramatically after 4R
 - it is difficult to accept more than -30% drawdown, most people just don't have the balls for it 
 - Dunn Capital best 40 year record, but it has had a -60% maxDD
+- everything that made him good at business didn't help at all for trading 
