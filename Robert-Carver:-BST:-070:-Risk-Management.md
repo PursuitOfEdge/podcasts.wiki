@@ -7,3 +7,4 @@
 - so the solution is to not only look at recent vola, but vola over the past few years, and set a limit for how big it can e.g. spike 10% in a day in nightmare scenario in the past 
 - his step #1: size your positions according to how much risk there is in the overall market/instrument you're trading 
 - book recs: When Genius Fails, Against the Gods 
+- your risk should be even on a really, really, really bad day you wouldn't be tempted to turn it off 
