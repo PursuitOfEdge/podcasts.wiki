@@ -25,4 +25,7 @@
 - he mostly trades trend and gets screwed in sideways markets
 - his systems are only 0.2, 0.11 (if he takes 100 trades he'll have 11%) expectancy which is very modest 
 - he mentions sometimes his systems spend 10/12 months in drawdown. feels like he makes his money just 2-3 good runs a month and the rest of the time he's just losing
-- 
+- build systems with the market type as the base
+- trend: moving averages
+- sideways: lower highs, bollinger band is falling
+- some people do fancy stuff with equity curve like rolling expectancy/moving average, but it's usually not worth it and can create problems itself 
