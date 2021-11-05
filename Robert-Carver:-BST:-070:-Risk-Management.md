@@ -2,3 +2,4 @@
 - e.g. if you expect a loss on a big day to be -2%, but you're losing that every other day, then there is a big difference and you should scale it back 
 - the way you're thinking about risk may be wrong or incomplete 
 - if they actually had good risk management, you'd never hear about them, they'd never be in the news 
+- you should have a volatility measure e.g. MA of standard deviation or ATR
