@@ -1,0 +1,2 @@
+- measure expected risk and realized risk
+- e.g. if you expect a loss on a big day to be -2%, but you're losing that every other day, then there is a big difference and you should scale it back 
