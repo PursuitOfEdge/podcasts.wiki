@@ -6,3 +6,4 @@
 - with vola sizing, the less volatile the bigger your position size, but the problem with vola is that when it is lower it has a tendency to spike back up quickly 
 - so the solution is to not only look at recent vola, but vola over the past few years, and set a limit for how big it can e.g. spike 10% in a day in nightmare scenario in the past 
 - his step #1: size your positions according to how much risk there is in the overall market/instrument you're trading 
+- book recs: When Genius Fails, Against the Gods 
