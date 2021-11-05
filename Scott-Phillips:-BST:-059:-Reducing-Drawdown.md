@@ -38,3 +38,4 @@
 - Dunn Capital best 40 year record, but it has had a -60% maxDD
 - everything that made him good as a businessman didn't help at all for trading (the idea that alphas can't trade) 
 - being good at trading like being a good martial artist, concert pianist, chess grandmaster
+- book recs: Market wizards, rem of a stock op, van tharp, mark douglas, steenberger
