@@ -33,3 +33,4 @@
 - bollinger/keltner breakout systems
 - 3-4 day time stop
 - Van Tharp: most traders put their stop too tight at the start of a trade, and too wide at the end of a trade
+- tighten stop dramatically after 4R
