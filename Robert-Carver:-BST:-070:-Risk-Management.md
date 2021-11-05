@@ -3,3 +3,4 @@
 - the way you're thinking about risk may be wrong or incomplete 
 - if they actually had good risk management, you'd never hear about them, they'd never be in the news 
 - you should have a volatility measure e.g. MA of standard deviation or ATR e.g. tomorrow this could move +/- 1% and incorporate this into your risk 
+- with vola sizing, the less volatile the bigger your position size, but the problem with vola is that when it is lower it has a tendency to spike back up quickly 
