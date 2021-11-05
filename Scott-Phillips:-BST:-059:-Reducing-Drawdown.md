@@ -35,3 +35,4 @@
 - Van Tharp: most traders put their stop too tight at the start of a trade, and too wide at the end of a trade
 - tighten stop dramatically after 4R
 - it is difficult to accept more than -30% drawdown, most people just don't have the balls for it 
+- Dunn Capital best 40 year record, but it has had a -60% maxDD
