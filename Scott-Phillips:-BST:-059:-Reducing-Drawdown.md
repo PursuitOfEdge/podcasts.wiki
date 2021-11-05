@@ -29,3 +29,6 @@
 - trend: moving averages
 - sideways: lower highs, bollinger band is falling
 - some people do fancy stuff with equity curve like rolling expectancy/moving average, but it's usually not worth it and can create problems itself 
+- likes shooting star pattern for breakdowns
+- bollinger/keltner breakout systems
+- 3-4 day time stop
