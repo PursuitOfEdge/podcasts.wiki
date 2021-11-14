@@ -1,1 +1,15 @@
-- 
+- started trading IBD CANSLIM style saying it was way easier to make money back then in the 90s
+- head of research for Larry Connors for 9 years
+- most people overcomplicate, the last step for his strategies is trying to remove as many rules as possible
+- RSI(2), %B
+- has a basket 10 strategies he can trade from but usually trades 5 at a time that he picks
+- mean reversion, breakout, trend following, momentum
+- some that hold days, weeks, months
+- tries to diversify the types of strategies and the length of their holds
+- the sooner people are trading multiple strategies that are different, the better
+- his MR run high 60s-low 70s, 6-7 day average hold
+- his breakouts run low 50s, hold 3-5 weeks
+- his momo/TF high 40s, low 50s, doesn't use a trailing stop, uses profit targets
+- he doesn't like being too dependent on the rare right tail event
+- just uses limit orders or next open price to get in
+- uses daily bars and C as the signal
