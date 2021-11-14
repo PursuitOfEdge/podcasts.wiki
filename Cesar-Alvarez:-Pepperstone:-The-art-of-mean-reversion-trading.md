@@ -22,3 +22,6 @@
 - stop losses in mean reversion where people typically put them at 5-10% will the strategy
 - and they tend to make things worse, however he still uses a 30% stop loss because that's when he just wants to get out psychologically
 - willing to take the risk on biotech/energy because when they bounce they bounce really well
+- for breakouts, he just uses a high breakout, but the key idea is that it's a NEW breakout e.g. it hasn't made a new high in the past month or so, and doesn't use volume at all, and doesn't want the breakout too huge
+- podcaster believes volatility is the only true asset class in the world, you're either long vola or short vola
+- momo: high vola, TF: low vola, MR: high vola
