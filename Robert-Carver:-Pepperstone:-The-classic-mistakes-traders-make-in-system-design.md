@@ -15,3 +15,6 @@
 - trades about 120 markets, plans to increase to 200
 - on any given day about 12-15 positions on
 - most common mistakes: 1. too much leverage, 2: trading too frequently, 3: overfitting
+- stddev 20% a year is holding the SP, so most traders should be comfortable with this, so since we target 20% we don't need leverage so we use 1
+- BTC vola is 8%/yr, so we would only use 1/4
+- if you're having a bad year, and you're targeting 20%, you might lose 10%. if you're targeting 200%, you'll have no money left
