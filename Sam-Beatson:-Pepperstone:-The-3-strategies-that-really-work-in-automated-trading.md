@@ -9,3 +9,4 @@
 - moving average crossovers, 20 > 80 and both pointing up, then if one crosses down, mean revert
 - 5 minute chart
 - BB (3x) with MA filter 8/20 mean reversion on FX major/minor spreads
+- breakouts are some of the most poorly understood and traded in the retail community, so failed breakouts can be a great opportunity 
