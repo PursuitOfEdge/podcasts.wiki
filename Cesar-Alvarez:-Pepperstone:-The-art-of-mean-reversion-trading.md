@@ -25,3 +25,4 @@
 - for breakouts, he just uses a high breakout, but the key idea is that it's a NEW breakout e.g. it hasn't made a new high in the past month or so, and doesn't use volume at all, and doesn't want the breakout too huge
 - podcaster believes volatility is the only true asset class in the world, you're either long vola or short vola
 - momo: high vola, TF: low vola, MR: high vola
+- the time you want to turn them off is usually the wrong time to turn them off e.g. you suffered a drawdown and it's already too late 
