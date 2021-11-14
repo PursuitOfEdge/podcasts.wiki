@@ -1,0 +1,2 @@
+- talks about stat arb/pairs trading
+- machine learning more for portfolio management and finding the state of the market rather than the actual strategy itself
