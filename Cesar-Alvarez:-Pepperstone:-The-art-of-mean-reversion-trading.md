@@ -17,3 +17,4 @@
 - pullback: 3 down closes, RSI(2) < single digits, %B is pulled back, 5% below 5MA
 - believes mean reversion works better in an uptrend than a sideways bound range because the uptrends tend to be higher volatility
 - uses historical volatility, you could also use percent ATR, there are short-term trades and you want them bouncing quickly
+- he has definitely seen degradation of the RSI(2) over the years as people have picked it up 
