@@ -19,4 +19,5 @@
 - uses historical volatility, you could also use percent ATR, there are short-term trades and you want them bouncing quickly
 - he has definitely seen degradation of the RSI(2) over the years as people have picked it up 
 - look for a bounce like RSI(2) > 50 again or get out after 10 days
-- 
+- stop losses in mean reversion where people typically put them at 5-10% will the strategy
+- and they tend to make things worse, however he still uses a 30% stop loss because that's when he just wants to get out psychologically
