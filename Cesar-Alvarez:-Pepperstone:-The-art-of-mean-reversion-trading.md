@@ -21,3 +21,4 @@
 - look for a bounce like RSI(2) > 50 again or get out after 10 days
 - stop losses in mean reversion where people typically put them at 5-10% will the strategy
 - and they tend to make things worse, however he still uses a 30% stop loss because that's when he just wants to get out psychologically
+- willing to take the risk on biotech/energy because when they bounce they bounce really well
