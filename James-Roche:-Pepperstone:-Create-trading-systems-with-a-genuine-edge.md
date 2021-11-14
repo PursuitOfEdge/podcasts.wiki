@@ -1,0 +1,3 @@
+- he started a company where he could build other people's strategies for them and it was a good move for him because within 6 months he was busier than ever
+- focuses on coding for clients as opposed creating a platform where others can code because he says there is already enough of that
+- if the real results were only HALF of the backtest, and you still want to keep trading it, it's probably a good system 
